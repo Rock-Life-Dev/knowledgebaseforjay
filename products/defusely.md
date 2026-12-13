@@ -81,6 +81,8 @@ Trial: **7 day free trial, no card** on the live site. [verified live]
 - Do not repeat unverified site claims in outreach without proof: "trained on thousands of real
   Reddit crisis cases", "SOC 2 aligned", per module "saves X min/incident", integrations "already
   connected". [inferred risk; check the app first]
+- No Cision integration exists. Meltwater works by email forwarding only, not an API connection.
+  [Mac SEO audit of the site against the app, 2026-12-13; Jay to decide keep, reword or remove]
 
 ## Keywords [verified, live titles and copy]
 
@@ -103,5 +105,9 @@ sections listed in CLAUDE.md must be preserved.
 
 1. Trial length: live site says 7 days; repo CLAUDE.md says "All tiers: 14 days free".
 2. Integrations named differently: /pricing says Cision, Meltwater, Brand24, Talkwalker; /affiliates
-   and /partners say Mention, Brand24 and Talkwalker are connected by API. Needs an app check.
+   and /partners say Mention, Brand24 and Talkwalker are connected by API. Audit 2026-12-13:
+   Cision is not built, Meltwater is email forwarding only. Others still need an app check.
+4. Two pages share the title for "Reddit crisis response". One page should own it (Jay to pick).
+5. Blog silent since 2026-06-07: the content engine saves drafts to a local folder that never
+   reaches the repo. [Mac SEO audit 2026-12-13]
 3. No live Stripe account, so a trial cannot convert to paid today. [inferred from memory]
