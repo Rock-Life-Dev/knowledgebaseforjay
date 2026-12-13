@@ -43,12 +43,28 @@ the review, in that trade's own words, so the owner gets their evenings back. [v
 | Roofing Made Easy | /roofing/ | roofing. | First measurement to final payment |
 | Handyman Made Easy | /handyman/ | handyman. | Quotes the small job in two minutes |
 
-Before pitching one trade, open that trade's live page and quote only its "What you get today"
-list. Electrical today lists: electrical service list (19 services with starter prices), flat rate
-quote, panel schedule and circuit directory PDF, circuit readings, job checklists, recurring visits,
-branded invoices, ACH (US), tax by state, payment reminders, booking page, review requests, visit
-reports, before and after photos, e-sign change orders, offline, voice ("Say it"), CSV import,
-material price tracker, permit and inspection tracker (manual entry). [verified, live /electrical/]
+### What each trade app has today [verified, each live trade page's "What is built" list, 2026-12-13]
+
+Pitch a trade only from its row. Shared by most rows: branded invoices with status, ACH (US) and
+e-Transfer email (Canada) on the invoice, tax for your state, payment reminders, booking page, review
+requests, visit reports, works offline then syncs, "Say it" voice fill, drafts save as you type,
+calendar feed, export anytime, support chat, material price tracker.
+
+| App | Trade specific tools live today |
+| --- | --- |
+| Cleaning | Recurring visits with skips, room checklists and photos, one invoice per month, due dates and late fees, Monday owner email, win back list, where clients came from, CSV import, Smart writing |
+| Landscaping | Landscaping and snow service catalog, quotes with several services, recurring services, rain day, season pause, snow day and snow billing, season mode |
+| Pool | Weekly recurring pool visits, water test log on the report, pool service list and checklist, rain day, season pause |
+| Painting | Paint service list, room by room bid, colour schedule with client sign off, lead safe record for pre 1978 homes, six paint checklists, bids with options and a deposit, change orders with signature, materials and receipts |
+| Plumbing | Plumbing price book and quote, water heater and equipment record, service call checklists, permit and inspection tracker (manual entry) |
+| HVAC | HVAC price book and quote, maintenance agreements, equipment history per address, refrigerant log, seasonal tune-up checklists, Dispatch SuperPower, permit and inspection tracker (manual entry) |
+| Electrical | Electrical service list (19 services with starter prices), flat rate quote, panel schedule and circuit directory PDF, circuit readings, job checklists, before and after photos, e-sign change orders, CSV import, permit and inspection tracker (manual entry) |
+| Contractors | Project service list, bids with options and deposit, phase checklists, schedule of values and progress draws, Ontario 10 percent holdback, subcontractor tracker and compliance vault, selection sheet, change orders, lien waiver log and lien waivers with e-signature, branded pay applications, permit and inspection tracker |
+| Roofing | Roof measurement in squares, good better best shingle options, insurance claim record and supplement log, deposits and draws, warranty record, six roof checklists, photo proof, crew dispatch SuperPower, rain day, permit and inspection tracker |
+| Handyman | Quick quote with hourly plus materials (minimum and trip fee), flat task price list, multi task job list, before and after photo per task, client sign off, materials and receipts, change orders, licence cap warning |
+
+The permit and inspection tracker is a record the owner fills in by hand. It never pulls, files or
+books a permit.
 
 ## Problems we solve (owner's words, then our fix) [verified, voc-bank and pain-point map]
 
