@@ -1,0 +1,39 @@
+name: SEO watch
+# Daily crawl-and-index check for every live site (ops/seo-watch.mjs).
+# 12:23 UTC is 7:23 AM Toronto in winter and 8:23 AM in summer, so it never alerts between 10 PM and 7 AM.
+# Problems go into one open issue labelled seo-watch (GitHub emails Jay). The issue closes itself when all clear.
+on:
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run checks
+        id: run
+        run: |
+          set +e
+          node ops/seo-watch.mjs
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the seo-watch issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODE: ${{ steps.run.outputs.code }}
+        run: |
+          gh label create seo-watch --color D93F0B --description "Daily SEO watch" 2>/dev/null || true
+          num=$(gh issue list --label seo-watch --state open --json number --jq '.[0].number')
+          if [ "$CODE" != "0" ]; then
+            if [ -n "$num" ]; then gh issue comment "$num" --body-file seo-watch-report.md
+            else gh issue create --title "SEO watch: sites need attention" --label seo-watch --body-file seo-watch-report.md; fi
+          elif [ -n "$num" ]; then
+            gh issue comment "$num" --body-file seo-watch-report.md && gh issue close "$num"
+          fi
