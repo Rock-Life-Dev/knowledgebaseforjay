@@ -25,6 +25,16 @@ the entire task restarts from Step 1 (Think). No shortcuts.
 
 ---
 
+## HARD RULE: READ THE PRODUCT PAGE FIRST (Jay, Dec 13, 2026)
+
+Before any plan, copy, outreach, post, ad or report about a product, read its page in
+`products/` (Trades Made Easy, Defusely, Start From Done, Back. To you.). Pitch only what the page
+lists as live, to the audience it names, with the offer it names (customer or partner). Never claim
+anything in its "do NOT do" list. Why: in Dec 2026 outreach pitched permits, which we do not do, and
+gave a partner the wrong offer.
+
+---
+
 ## HARD RULE: DATA DRIVES EVERY DECISION (Jay, Oct 23, 2026)
 
 Applies to every project and every task, not just one.
