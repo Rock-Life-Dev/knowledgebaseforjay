@@ -32,6 +32,19 @@ Sister domain: reversejournal.com (Reverse Journaling hub, funnels to the app). 
 3. **Career changers:** identity frame, "Become the one who already did it". No pain hooks.
 4. **Restarters (November to January):** fresh start effect. "Meet your 2027 self first."
 
+## More verified detail from Jay's Mac (2026-12-13)
+
+Source: Claude Project doc governor/MASTER-ASKS.md and ~/Obsidian/Start From Done/.
+
+- Audience: US first, women 22 to 40, with gender neutral creative. 60% of paid spend goes to NY,
+  Atlanta, Miami, Dallas and LA. Canada is second, not Quebec (Oct 23).
+- Pains in their words: "my vision board never worked"; planners quit from overload and guilt;
+  anger about billing in category reviews.
+- Extra price point: photo pack $4.99.
+- Creators: 30 creators, drafts only. Terms conflict: 30% for 12 months (dashboard) vs 20% of the
+  first year (drafts). Unresolved.
+- Status: Android closed testing.
+
 ## Problems we solve [verified, POSITIONING.md and live home]
 
 - Vision boards and manifesting apps give the dream but no plan; planners give the plan but no dream.

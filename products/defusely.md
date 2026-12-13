@@ -38,7 +38,7 @@ not look like a feature of a monitoring tool. [verified, category-design/01-pov-
   Overviews, so a bad thread keeps hurting.
 - Silence looks like guilt, corporate replies trigger pile ons, legal rewrites stall the response.
 
-## What the product does (as claimed on the site, not checked in the app)
+## What the product does (as the site claims it; see the code check above)
 
 - AI severity score 0 to 5, thread summary, suggested actions; "under 3 min from Reddit URL to
   severity assessment".
@@ -50,6 +50,29 @@ not look like a feature of a monitoring tool. [verified, category-design/01-pov-
 - Competitive Intelligence add on (share of voice, competitor mentions).
 - Alerts arrive three ways: direct API, email forwarding, or paste a thread URL.
 - Built in "physiological sigh" breathing step before a response goes for approval.
+
+## Checked in the app code (2026-12-13)
+
+Source: app repo on Jay's Mac, ~/defusely-confilict-os-reddit-platform (last commit 2026-11-25).
+The ~/Desktop/Defusely/app path in CLAUDE.md is a stale iCloud copy from March 2026.
+
+- Built: severity 0 to 5 with six labels; War Room per thread per brand; the 7 step workflow;
+  approvals with an audit trail; real API integrations for Brand24, Mention and Talkwalker.
+- Partial: role based access (viewer and client limits are enforced in the browser only, not in the
+  database); post-mortem export is PDF only, and "slides" is a landscape PDF, not PowerPoint;
+  Meltwater works by email forwarding only.
+- Not built: Cision; Competitive Intelligence add-on gating (open to everyone, no migrations for its
+  tables, yet marketing sells it at $29/$49/$89); self serve Stripe billing (staging only, price IDs empty).
+- Customers: zero paid. The "paying" orgs in the database are internal or complimentary. Oct 17: 24
+  sign-in users, none new since Jul 2.
+- ICP: US PR agencies with 10 to 200 staff and a crisis or digital practice; in-house comms at
+  Reddit-exposed mid-market brands (DTC, gaming, supplements, fintech, consumer electronics).
+  Personas: VP Brand, agency director, crisis director, legal, Reddit operator
+  (docs/DEEP-RESEARCH-PERSONAS-2026-06-06.md).
+- Pains: the first two hours of a Reddit crisis are chaos; hostile threads rank on Google for months;
+  agency crisis work is invisible to the client.
+- Founding partner terms: annual rate billed monthly, locked for life, manual Stripe invoices
+  (GTM-outreach-pack-2026-07-10.md).
 
 ## Plans and prices [verified, live /pricing]
 
@@ -81,6 +104,8 @@ Trial: **7 day free trial, no card** on the live site. [verified live]
 - Do not repeat unverified site claims in outreach without proof: "trained on thousands of real
   Reddit crisis cases", "SOC 2 aligned", per module "saves X min/incident", integrations "already
   connected". [inferred risk; check the app first]
+- PowerPoint export, an enforced paid CI add-on, live self serve billing, "80% faster response" or any
+  other unsourced stat. [app code check 2026-12-13]
 - No Cision integration exists. Meltwater works by email forwarding only, not an API connection.
   [Mac SEO audit of the site against the app, 2026-12-13; Jay to decide keep, reword or remove]
 
@@ -103,10 +128,13 @@ sections listed in CLAUDE.md must be preserved.
 
 ## Open conflicts (fix or decide)
 
-1. Trial length: live site says 7 days; repo CLAUDE.md says "All tiers: 14 days free".
+1. Trial length, settled: 7 days is canonical (signup, trial emails, about 20 marketing pages). The
+   14 days in repo CLAUDE.md, the app's AuthContext fallback, DevStatus and the CI add-on block are
+   leftovers to fix. Read-only grace on days 7 to 14.
 2. Integrations named differently: /pricing says Cision, Meltwater, Brand24, Talkwalker; /affiliates
    and /partners say Mention, Brand24 and Talkwalker are connected by API. Audit 2026-12-13:
-   Cision is not built, Meltwater is email forwarding only. Others still need an app check.
+   Cision is not built, Meltwater is email forwarding only. Brand24, Mention and Talkwalker are
+   real API integrations (app code check).
 4. Two pages share the title for "Reddit crisis response". One page should own it (Jay to pick).
 5. Blog silent since 2026-06-07: the content engine saves drafts to a local folder that never
    reaches the repo. [Mac SEO audit 2026-12-13]

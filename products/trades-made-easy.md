@@ -66,6 +66,43 @@ calendar feed, export anytime, support chat, material price tracker.
 The permit and inspection tracker is a record the owner fills in by hand. It never pulls, files or
 books a permit.
 
+## More verified detail from the Trades Handoff on Jay's Mac (2026-12-13)
+
+Source: ~/Documents/APP Dev /Trades/00 Handoff (Decision Log, Hard Rules, Status), Copy and Research folders.
+
+- Audience: solo owners and trades up to 50 people (DL 2026-11-06). About 45 to 49% of owners in
+  licensed trades are 55+ (Research/owner-demographics-by-trade-2026-11-06.md). Segments: residential,
+  commercial, both (DL 2026-12-09). Regions: all of Canada and the US; BC first, then Ontario.
+- Lead pains, in our copy: "Clients do not leave over the work. They leave when nobody tells them what
+  is going on." and "Owners are tired of paying extra for every small thing."
+  (Copy/TME features list insights page and site copy 2026-12-06.md)
+- Live in all 10 apps: quotes, measured estimator, booking page, Dispatch, crew day link, job journal
+  and PDF, photos and visit reports, invoices and receipts, progress billing and holdbacks, email
+  reminders, bookkeeper copies, sub pay ledger, reschedule, win back, snow day sheet, Instant Quote.
+  Off: card payments, paid estimates, QuickBooks, text reminders, Google review sync, Receptionist (mock).
+- Founding offer (DL 2026-11-22, live Nov 23): owners 1 to 50 get Essentials free for life; 51 to
+  150 free for 2 years; 151 to 250 half price for 12 months.
+- Trial: reverse trial of All Powers, 14 days, no card (30 days for switchers).
+- Module prices after the first 500 free seats (DL 2026-12-09): Marketing $29, Dispatch $19,
+  Receptionist $19 (30 calls, then $0.50), Instant Quote $39 (300 quotes). Platform fee 1%, capped at $25.
+- Billing: paid plans off; Stripe activation in review (DL 2026-12-10).
+- Partners: Harold (Orange Vibe Coaching), Mike (LeanScaper). Real user: Josh (Casa Buena, BC electrical).
+- Outreach rules: drafts only, at most 10 sends a day, 4 emails over 21 days, a reply stops the
+  sequence, no commission figures in email (Outreach/outreach-templates-and-qa-gate-2026-12-08.md).
+- Testimonials allowed: only Tyler (GC) and Stephan (Electrician), first name and trade, plus real
+  public Reddit quotes. No review gating. No competitor named outside a sourced, dated comparison,
+  never in ads. (04 Hard Rules.md)
+- Search keywords: "jobber pricing" (US 4,400 a month), "jobber alternative" (KD 0, CPC $59),
+  "housecall pro pricing", "[trade] software" (Research/seo-ai-search-research-2026-11-07.md).
+- Competitors: ServiceTitan, Jobber, Housecall Pro, FieldPulse, Workiz, Joist.
+- Google Play: 0 apps in production as of Nov 19; a personal account needs 12 testers for 14 days per app.
+- Permits, in full: today the tracker is manual entry only, and Jay said on Dec 12 "we don't do
+  permits", so never claim it. A regional permits upsell is planned, BC then Ontario (DL 2026-12-08);
+  rollout beyond those is on hold (DL 2026-12-09); price and tier are open.
+- The Mac Handoff Decision Log still lists the Nov 22 prices ($29/$99/$199/$399) and has no Dec 11
+  entry. GitHub main is newer: commit b584080 changed apps/site/data/pricing-lock.json to
+  99/149/199/299 (Jay's Dec 11 decision). Main wins; the Mac copy is behind.
+
 ## Problems we solve (owner's words, then our fix) [verified, voc-bank and pain-point map]
 
 | Pain | Fix |

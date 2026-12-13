@@ -57,6 +57,27 @@ No affiliate or partner program found on the site or in the repo. [verified, not
 - No ISBN, publish date, review rating or membership benefit may be invented. [verified, FLOWS.md]
 - Do not claim the membership is live.
 
+## More verified detail from Jay's Mac (2026-12-13)
+
+Source: GitHub Rock-Life-Dev/backtoyou, back-to-you/docs (moved there Dec 12; Obsidian copies are frozen).
+
+- Format: 6x9 hardcover. Partly written from an ICU bed.
+- Buyers: about 60% or more female, reached by quote cards. Not aimed at dementia patients or families.
+- Partners: Indigo Oakville consignment (waits on an ISBN); Copywell is the lead printer; Halton
+  Alzheimer Society is the first charity contact.
+- Author name rules: write "Jasen Rockliffe", never "Jay Rockliffe". Do not call Jay a father or a
+  caregiver. No invented imprint. Never link backtoyou.com. No endorsement or funding claims Jay
+  did not make.
+
+## Open conflicts (fix or decide)
+
+1. First printing: 100 vs 500 copies (the live site says 500).
+2. Orders: the Mac docs say 3 orders, $225 CAD, last Sep 9. Live Stripe (read Dec 12) shows 4 x $75
+   = $300 CAD, last Oct 30. Stripe is newer and wins.
+3. "Free. No noise." was dropped Oct 29 but is still in Hard Rules.
+4. Schema lists publisher "Rock Life Publishing", but the rule says no invented imprint.
+5. The site footer signs "Jay Rockliffe", which breaks the author name rule.
+
 ## Voice
 
 "Quiet Return": restraint, warm paper tones, one gesture, nothing urgent or loud. No hype, no
