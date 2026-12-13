@@ -95,3 +95,7 @@ deadline calculator; plan your 2027 backward.
 
 1. features.json says "Invite friends, both get 14 days of Pro Manifestor"; referrals.js says give a
    month, get a month. One is out of date.
+2. The Future Photo label in the app says "AI preview", but the copy rule bans "AI" in consumer copy.
+   Jay to decide which wins. [Mac SEO audit 2026-12-13]
+3. Publishing stalled: 42 articles in Oct 2026, 2 in Nov, none since Nov 5. reversejournal.com ranked
+   #2.9 for "reverse journaling" on Nov 3. [Mac SEO audit 2026-12-13]
