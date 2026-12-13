@@ -107,7 +107,7 @@ Trial: **7 day free trial, no card** on the live site. [verified live]
 - PowerPoint export, an enforced paid CI add-on, live self serve billing, "80% faster response" or any
   other unsourced stat. [app code check 2026-12-13]
 - No Cision integration exists. Meltwater works by email forwarding only, not an API connection.
-  [Mac SEO audit of the site against the app, 2026-12-13; Jay to decide keep, reword or remove]
+  [app code check 2026-12-13. Jay decided 2026-12-13: keep the site copy as is. Outreach, ads and new copy still never claim either one.]
 
 ## Keywords [verified, live titles and copy]
 
