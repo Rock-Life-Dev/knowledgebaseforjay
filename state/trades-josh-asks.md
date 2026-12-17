@@ -6,7 +6,7 @@ Updated 2026-12-17. Status words: done = built and on main or in draft PR with t
 |---|-----|--------|----------|------|
 | 1 | Multiple sites and contacts per client | done | migration 0235_customer_contacts.sql, sites table, contacts UI | none |
 | 2 | Price book CSV import (names, descriptions, costs) | done, needs Josh's file | features/price-book/PriceBookCsvImport.tsx, worker/price-book.js, PR #294 | Run Josh's real CSV through it |
-| 3 | Geolocation autofill on signup address | not started | no navigator.geolocation or address lookup in signup.ts or SignInPage.tsx | Build: browser location, then reverse lookup, owner confirms |
+| 3 | Geolocation autofill on signup address | partly (draft PR #301) | Province already prefills from Cloudflare at signup. New: Settings > Business address has a button that adds city, region and postal code from the connection (worker/geo-hint.js, 2 tests, no third party). Approximate only | Street level needs a geocoder (Google Places or similar): needs Jay's approval for spend and a key |
 | 4 | $90 book service call card gone from client profile | needs live check | no "$90" card in client page code on main | Walk the live client profile and screenshot |
 | 5 | Client edit page fixes (jobs, prices, quote options at bottom of edit client) | partly | PR #295 reworked edit client sheet | Verify against Josh's wording once seen |
 | 6 | Quotes page: combined list plus separate New quote button | partly | PR #295 quotes tab | Verify combined list of quick and saved quotes |
@@ -15,7 +15,7 @@ Updated 2026-12-17. Status words: done = built and on main or in draft PR with t
 | 9 | Email scan for supplier invoices tied to jobs | partly | inbound-bills.js (forward to inbox address), approved bills post to job costs, PO link in PR #301 | Direct Gmail scan needs Google OAuth scope approval; investigate |
 | 10 | Quick actions menu top right, one tap send a quote | partly | components/QuickActionsMenu.tsx exists | Verify the send-quote action and position |
 | 11 | Client folders: open jobs, quotes, billing, schedule | done (draft PR #301) | worker/client-folder.js, features/clients/ClientFolder.tsx, tests green, walk at 390 passes | Merge |
-| 12 | Card fee pass-through and fee by payment method | partly | worker/card-fees.js convenience fee, capped, US state ban list | Add per-method rule: no fee for cash or cheque, fee for card or Interac; counsel check |
+| 12 | Card fee pass-through and fee by payment method | partly | worker/card-fees.js (card fee, capped at processing cost, off by default, banned states), worker/etransfer.js (Interac e-Transfer service fee), cash and cheque are recorded by hand with no fee | Verify the invoice shows the right fee per method on a live invoice; counsel check on surcharge rules |
 | 13 | Watermark creatives, hold high-res until print is ordered | done on main | worker/marketing-proofs.js, migration 0241, MarketingProofGatePanel | Verify live |
 | 14 | Affiliate for Josh: 20 percent first year, QR, link, dashboard | partly | affiliate-portal.js, affiliates.js, qrSvg and qrPng exist | Confirm rate setting for Josh and create his row |
 | 15 | Daily morning deploys with fix notes to Josh | not started | none | Draft only: needs a schedule and Jay's go |
@@ -23,6 +23,7 @@ Updated 2026-12-17. Status words: done = built and on main or in draft PR with t
 | 17 | Research open-source live video walkthrough | not started | | Research only |
 | 18 | Research municipal permit API bridge | not started | | Research only. Never claim permits |
 | 19 | Wipe Josh's account | waiting | | Only on Jay's go |
+| J8 | Superhero cheers on encouragement | done (draft PR #301) | strongMargin and materialsIn wins in features/celebrate, 73 celebrate tests | Verify live |
 | J1 | Project (client, project, jobs) | done as client folder | jobs grouped under sites in the folder | A separate project table only if Josh asks for it |
 | J2 | Profit per job on all tiers, with insights | partly | client folder shows profit per job and next-step insights; MarginDashboard exists | Show on every tier, check money visibility rules |
 | J3 | Before and after photos | not started | photo-import.js exists for imports only | Build |
