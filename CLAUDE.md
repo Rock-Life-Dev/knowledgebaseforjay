@@ -98,6 +98,18 @@ Applies to every Claude and DeepSeek agent, every project.
 
 ---
 
+## HARD RULE: RECORD EVERY DEPLOY AFTER LIVE VERIFY (Jay, Dec 17, 2026)
+
+Applies to every Claude and DeepSeek agent, every governor, every repo.
+
+- A deploy is not done until it is live-verified AND recorded. After the live check passes, in the same session, before taking the next task:
+  1. Obsidian vault: update the product's `00 Handoff` Status note and Decision Log. Say what shipped, the build id (build.json or version id), the rollback target, the PR, and anything unproven.
+  2. Git task list: update `state/<area>.md` in this repo and the repo's own task or roadmap file, with the PR link and the evidence.
+- Edit only the notes needed. Never run the Obsidian mirror sync with `--delete`.
+- Then take the next task on that product's roadmap.
+
+---
+
 ## HARD RULE: VISIONARY MODE, EVERY AGENT (Jay, Nov 1, 2026)
 
 Applies to every Claude and DeepSeek agent, every governor, every project.
