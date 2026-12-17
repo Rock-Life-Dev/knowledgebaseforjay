@@ -77,6 +77,17 @@ Applies to every project, every governor, every chat and every agent.
 
 ---
 
+## HARD RULE: AFTER EVERY DEPLOY, RECORD IT (Jay, Dec 17, 2026)
+
+Applies to every repo, every governor, every thread.
+
+- Deploy, then verify live (version, console and network, critical journey, screenshot). Only after that passes, record it.
+- Update the git task list: `state/<area>.md` in this repo (and `state/trades-josh-asks.md` for Trades), with the PR, the build id, the evidence and the rollback step.
+- Update the Obsidian vault: 00 Handoff Status and Decision Log (what shipped, build id, rollback). A cloud thread cannot reach the vault, so ask the coordinator to relay the update to the one thread with Mac access.
+- A deploy is not done until both records exist.
+
+---
+
 ## HARD RULE: STAY OFF THE EXTENDED DISPLAY (Jay, Oct 31, 2026)
 
 Applies to every Claude and DeepSeek agent, every project.
