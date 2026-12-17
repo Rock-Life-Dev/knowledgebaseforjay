@@ -44,3 +44,9 @@ Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in dra
 - Known polish: the post step shows the words "Make a post" as both label and button. Fix in the next PR.
 - Items J3 (before and after photos) and J4 (post job checklist) now done. J5 newsletter: next, opt-in consent on the client plus a subscribed step.
 - Rollback: wrangler rollback per trade worker, or revert e871f944 on main.
+
+## PR 316 live (2026-12-17, 23:00 UTC)
+- Merged bea56e1c. All 10 trade builds green, /app/version.txt shows bea56e1c on cleaning, painting, pool, handyman, electrical, hvac.
+- Fix: postJobChecklist.ts and PostJobChecklist.tsx collided on case-insensitive disks (macOS vite build resolved the component import to the .ts file). Logic and test renamed to postJobChecklistModel. Button now says Write the post. No other .ts and .tsx source pairs collide (others are tests or css).
+- Live walk on the cleaning demo at 375 and 1280: Finish this job card renders, no page errors.
+- Rollback: revert bea56e1c on main, or wrangler rollback per trade worker.
