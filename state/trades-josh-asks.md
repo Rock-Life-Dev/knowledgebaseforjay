@@ -44,3 +44,7 @@ Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in dra
 - Known polish: the post step shows the words "Make a post" as both label and button. Fix in the next PR.
 - Items J3 (before and after photos) and J4 (post job checklist) now done. J5 newsletter: next, opt-in consent on the client plus a subscribed step.
 - Rollback: wrangler rollback per trade worker, or revert e871f944 on main.
+
+## PR 304 live (2026-12-17, before PR 303)
+- Invoice labels fix, commit 25091a65, deployed just before PR 303 (e871f944). Covered by the same live walk and build.json seq 1985.
+- Obsidian Trades 00 Handoff Status and Decision Log updated for PR 301, 303 and 304 (hard rule, 2026-12-17).
