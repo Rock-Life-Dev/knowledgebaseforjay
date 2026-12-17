@@ -26,8 +26,8 @@ Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in dra
 | J8 | Superhero cheers on encouragement | done (PR #301, live 9f5f8574) | strongMargin and materialsIn wins in features/celebrate, 73 celebrate tests | Verify live |
 | J1 | Project (client, project, jobs) | done as client folder | jobs grouped under sites in the folder | A separate project table only if Josh asks for it |
 | J2 | Profit per job on all tiers, with insights | partly | client folder shows profit per job and next-step insights; MarginDashboard exists | Show on every tier, check money visibility rules |
-| J3 | Before and after photos | not started | photo-import.js exists for imports only | Build |
-| J4 | Post job marketing checklist | not started | PostDraft exists | Build |
+| J3 | Before and after photos | done, live e871f944 | before and after pair in Finish this job card, photo kinds already in the job screen | none |
+| J4 | Post job marketing checklist | done, live e871f944 | features/jobs/PostJobChecklist.tsx, 13 tests, real-app walk | Rename duplicate Make a post label |
 | J5 | Newsletter integration | partly | worker/newsletter.js subscriber flow | Wire into the post job checklist |
 | J6 | Yard sign and truck magnet | done (PR #301, live 9f5f8574) | features/print/signModel.ts, 10 tests, screenshot | Merge |
 | J7 | Job costing and POs | done (PR #301, live 9f5f8574) | worker/purchase-orders.js, migration 0251, 6 tests, walk at 390 | Merge. Josh asked Dec 16 for POs tied to a job: covered |
@@ -36,3 +36,11 @@ Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in dra
 - All 11 Workers Builds green on 9f5f8574. build.json seq 1976 on hvac, plumbing, cleaning, painting, roofing, pool, handyman, landscaping, electrical.
 - Cleaning demo walked live at 375 and 1280: home, Clients, client More, "Jobs, quotes and billing" folder (1 job, profit line says "No costs logged yet, so no profit figure", unpaid $203.40), Money tab shows Purchase orders. No page errors, no 4xx or 5xx outside PostHog. Screenshots: /mnt/project-files/trades/live-2026-12-17/.
 - Not yet walked live: yard sign and truck magnet picker, Settings address-fill button (both covered by local walks).
+
+## PR 303 live (2026-12-17, 20:50 UTC)
+- Merged e871f944 (squash). All 10 trade builds green, build.json seq 1985 on painting, pool, handyman, electrical, cleaning; version.txt shows e871f944.
+- Adds the Finish this job card (before and after photos, photo consent, make a post, review asked; each step read from saved data), the before and after pair view, ?job= deep link, and authed job photo thumbnails (they showed 401 after a reload).
+- Live walk on the cleaning demo at 375 and 1280: card renders, 0 of 3 done on a fresh demo job, no page errors. Screenshots in /mnt/project-files/trades/live-2026-12-17/post-job-live-*.png.
+- Known polish: the post step shows the words "Make a post" as both label and button. Fix in the next PR.
+- Items J3 (before and after photos) and J4 (post job checklist) now done. J5 newsletter: next, opt-in consent on the client plus a subscribed step.
+- Rollback: wrangler rollback per trade worker, or revert e871f944 on main.
