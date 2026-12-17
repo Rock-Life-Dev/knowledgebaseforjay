@@ -50,3 +50,7 @@ Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in dra
 - Fix: postJobChecklist.ts and PostJobChecklist.tsx collided on case-insensitive disks (macOS vite build resolved the component import to the .ts file). Logic and test renamed to postJobChecklistModel. Button now says Write the post. No other .ts and .tsx source pairs collide (others are tests or css).
 - Live walk on the cleaning demo at 375 and 1280: Finish this job card renders, no page errors.
 - Rollback: revert bea56e1c on main, or wrangler rollback per trade worker.
+
+## PR 304 live (2026-12-17, before PR 303)
+- Invoice labels fix, commit 25091a65, deployed just before PR 303 (e871f944). Covered by the same live walk and build.json seq 1985.
+- Obsidian Trades 00 Handoff Status and Decision Log updated for PR 301, 303 and 304 (hard rule, 2026-12-17).
