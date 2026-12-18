@@ -1,5 +1,7 @@
 # Trades Made Easy: Josh's asks (Dec 14 call and Dec 16 chat), due Fri Dec 18
 
+> **Source of truth moved (2026-12-18):** Josh's status now lives only in Rock-Life-Dev/tradesmadeeasy.com issue #345 (https://github.com/Rock-Life-Dev/tradesmadeeasy.com/issues/345), which the product governor updates at every check-in. This file is a frozen snapshot of the Dec 17 table and deploy notes. Do not update it; update #345.
+
 Updated 2026-12-17 (15:50 UTC). Status words: done = built and on main or in draft PR with tests; partly = some of it exists; not started. "On main" means the code is there, not that the live site was re-walked today unless the evidence says so. Repo: Rock-Life-Dev/tradesmadeeasy.com. PR #301 merged to main as 9f5f8574 and is live on all 10 trade hosts and the site (build seq 1976, build.json and /app/version.txt show 9f5f8574). Rollback: wrangler rollback per worker, or revert 9f5f8574 on main (hvac and plumbing needed a second build run, the first run rolled back on its own).
 
 | # | Ask | Status | Evidence | Next |
